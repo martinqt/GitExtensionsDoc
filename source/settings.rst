@@ -868,6 +868,16 @@ This page allows you to turn off certain confirmation popup windows by uncheckin
 
 This page allows detailed settings to be modified.
 
+.. settingsgroup:: Revision graph
+
+  Settings affecting how the grid is rendered.
+
+  .. setting:: Merge graph lanes having common parent
+
+  .. setting:: Render graph with diagonals
+
+  .. setting:: Straighten graph diagonals
+
 .. settingsgroup:: Push window
 
     .. setting:: Get remote branches directly from the remote
@@ -920,6 +930,8 @@ This page allows detailed settings to be modified.
 
 .. settingsgroup:: Tabs
 
+  Changes to tabs settings require a restart of Git Extensions in order to have effect.
+
   .. setting:: Show the Console tab
 
     Show the Console tab in the :ref:`browse-repository` window.
@@ -927,6 +939,25 @@ This page allows detailed settings to be modified.
   .. setting:: Show GPG information
 
     Show tab for GPG information if available.
+
+  .. setting:: Show output history as tab (otherwise as panel)
+
+    The output displayed in the process dialog and the trace output is retained and shown in the output history.
+
+    - With this set, the output history is displayed in a tab in the lower pane of the :ref:`browse-repository` window.
+    - With this unset, the output history is displayed in a panel docked to the lower left corner of the :ref:`browse-repository` window.
+
+      The panel also uses some space of the file status list of the :ref:`browse-repository-tabs-diff` tab.
+
+      The panel height can be adapted using the splitter control of the :ref:`browse-repository-left-panel`.
+
+      The visibility of the panel can be toggled using the hotkey `Ctrl+9`. The same hotkey focuses the output history.
+
+  .. setting:: Process history depth
+
+    The number of process and trace output to be retained in the process history.
+
+    0 disables the process history.
 
 .. settingspage:: Commit dialog
 
